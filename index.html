@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yousef Amir Academy — Media Buying Training</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-name">Yousef Amir</div>
+      <div class="brand-sub">Academy</div>
+    </div>
+    <nav class="nav">
+      <button class="nav-item active" data-section="learn">Learn</button>
+      <button class="nav-item" data-section="quiz">Quiz</button>
+      <button class="nav-item" data-section="history">History</button>
+    </nav>
+    <div class="stats">
+      <div class="stat-row"><span>Lessons read</span><span id="lessons-count">0</span></div>
+      <div class="stat-row"><span>Quizzes solved</span><span id="quiz-count">0</span></div>
+      <div class="stat-row"><span>Accuracy</span><span id="accuracy">—</span></div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <!-- LEARN SECTION -->
+    <section id="section-learn" class="section active">
+      <div class="learn-layout">
+        <div class="learn-sidebar">
+          <input id="lesson-search" type="text" placeholder="Search lessons..." class="search">
+          <div id="lesson-list" class="lesson-list"></div>
+        </div>
+        <div class="learn-content">
+          <div id="lesson-content" class="lesson-content">
+            <div class="welcome">
+              <h1>Welcome.</h1>
+              <p>This academy teaches you how to actually run performance ads — not the theory you find on YouTube, the decisions you make when the data is messy and the client is watching.</p>
+              <p>Start with Level 1 to build the vocabulary. Level 2 is where you learn to diagnose broken campaigns. Level 3 is where you learn to fix them and scale.</p>
+              <p>After each lesson, head to the <strong>Quiz</strong> tab and pressure-test yourself against real-style scenarios.</p>
+              <p class="tip">Tip: you can search lessons by name or topic above.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIZ SECTION -->
+    <section id="section-quiz" class="section">
+      <div class="quiz-header">
+        <h1>Scenario Quiz</h1>
+        <div class="quiz-filters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="1">Level 1</button>
+          <button class="filter-btn" data-filter="2">Level 2</button>
+          <button class="filter-btn" data-filter="3">Level 3</button>
+          <select id="topic-filter">
+            <option value="all">All topics</option>
+            <option value="metrics">Metrics</option>
+            <option value="diagnosis">Diagnosis</option>
+            <option value="creative">Creative</option>
+            <option value="scaling">Scaling</option>
+            <option value="cro">CRO / Funnel</option>
+            <option value="tracking">Tracking</option>
+            <option value="structure">Structure</option>
+          </select>
+          <button id="new-quiz" class="primary">New Scenario</button>
+        </div>
+      </div>
+      <div id="quiz-area" class="quiz-area"></div>
+    </section>
+
+    <!-- HISTORY SECTION -->
+    <section id="section-history" class="section">
+      <div class="history-header">
+        <h1>Quiz History</h1>
+        <p class="muted">Your last 5 quiz attempts. Resets after the 5th.</p>
+      </div>
+      <div id="history-list" class="history-list"></div>
+    </section>
+  </main>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
